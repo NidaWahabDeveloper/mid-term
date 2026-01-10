@@ -137,6 +137,7 @@
     /* display: flex;
     justify-content: space-evenly; */
 }
+
 .content1 {
     margin-left: 1rem;
     margin-right: 1rem;
@@ -555,7 +556,7 @@ button:hover{
 /* signin page styling till row 660  */
 
 body.signin {
-    font-family: Arial, sans-serif;
+    /* font-family: Arial, sans-serif; */
     background: #fff;
     text-align: center;
 }
@@ -653,18 +654,18 @@ body.signin {
     cursor: pointer;
 }
 
-footersignin {
+.footersignin {
     margin-top: 30px;
     font-size: 12px;
 }
 
-footersignin a {
+.footersignin a {
     margin: 0 10px;
     color: #0066c0;
     text-decoration: none;
 }
 
-footersignin p {
+.footersignin p {
     margin-top: 10px;
     color: #555;
 }
